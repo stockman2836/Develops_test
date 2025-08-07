@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #1f2937;
+}
+
+body {
+  color: #1f2937;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  color: inherit;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #1f2937 !important;
+}
+
+p, span, div, label {
+  color: #1f2937;
+}
+
+input, textarea, select {
+  color: #1f2937 !important;
+  background-color: #ffffff !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #6b7280 !important;
+}
+
+a {
+  color: #2563eb;
+}
+
+a:hover {
+  color: #1d4ed8;
+}
+
+button {
+  color: inherit;
+}
+
+.bg-blue-600, .bg-blue-600:hover,
+.bg-blue-700, .bg-blue-700:hover {
+  color: white !important;
+}
+
+.bg-green-600, .bg-green-600:hover,
+.bg-green-700, .bg-green-700:hover {
+  color: white !important;
+}
+
+.text-white {
+  color: white !important;
+}
+
+.hover\:bg-blue-700:hover,
+.hover\:bg-green-700:hover {
+  color: white !important;
+}
+
+a.bg-blue-600, a.bg-blue-600:hover,
+a.bg-green-600, a.bg-green-600:hover,
+button.bg-blue-600, button.bg-blue-600:hover,
+button.bg-green-600, button.bg-green-600:hover {
+  color: white !important;
+  text-decoration: none;
+}
+
+[class*="bg-blue-"], [class*="bg-green-"] {
+  color: white !important;
+}
+
+[class*="bg-blue-"]:hover, [class*="bg-green-"]:hover {
+  color: white !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #ffffff;
+    --foreground: #1f2937;
+  }
+  
+  body {
+    color: #1f2937;
+    background: #ffffff;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
